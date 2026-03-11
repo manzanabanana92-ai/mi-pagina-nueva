@@ -1,0 +1,19 @@
+.titulo{
+    padding-top: 30 px;
+    padding-top: 20 px;
+    padding-top: 30 px;
+    padding-top: 30 px;
+    background-color: royalblue;
+}
+a{
+    font-size: 30 px;
+}
+a:hover{
+    font-size: 40px;
+    background-color: cornflowerblue;
+}
+h1{
+    text-align: center;
+    width: 100 px;
+    margin-top: 20 px;
+}

@@ -1,0 +1,42 @@
+#main-header{
+    background-color:rgb(110, 19, 16);
+    color: rgb(245, 241, 241);
+    padding: 20px;
+    text-align: center;
+}
+#hero-section{
+    border: 5px solid#122836;
+    border-radius: 15px;
+    margin: 20px;
+    padding: 40px;
+text-align: center;
+}
+/*
+#btn-acciona{
+    background-color: #811205;
+    color: white;
+    font-size: 1.2rem;
+    padding: 10px 25px;
+    cursor: pointer;
+}*/
+
+
+#navbar{
+    background-color: #f1f1f1;
+    width: 200px;
+    box-shadow: 2px 0px 5px rgb(red, green, blue);
+}
+
+#footer-contact{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #333;
+    color: beige;
+    font-style: italic;
+    text-align: center; 
+}
+button:hover{
+    background-color: #333;
+    transition: 0.3s;
+}

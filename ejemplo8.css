@@ -1,0 +1,13 @@
+.titulo{
+    padding-top: 20 px;
+    padding-bottom: 10 px;
+    padding-left: 20 px;
+    padding-right: 20 px;
+    background-color: rgb(0, 89, 255);
+}
+a{
+    font-size: 30 px;
+}
+button:hover{
+    background-color: blue;
+}
